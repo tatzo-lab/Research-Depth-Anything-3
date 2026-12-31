@@ -1,0 +1,12 @@
+Research-Depth-Anything-3
+
+This repository includes procedures adapted from the following project.
+
+1. Depth Anything 3 (https://github.com/ByteDance-Seed/Depth-Anything-3),
+   Copyright 2025 The Depth Anything 3 Team, Apache License 2.0
+   The image resizing rule in Scripts/src/model/preprocess.py follows its input
+   processor.
+
+The Depth Anything 3 source code, the DA3-SMALL and DA3-BASE weights (Apache License 2.0)
+and the TUM RGB-D dataset (CC BY 4.0) are not included. Scripts/README.md explains how to
+get them.

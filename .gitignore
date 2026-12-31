@@ -1,0 +1,5 @@
+__pycache__/
+.pytest_cache/
+.DS_Store
+Scripts/exp/
+Depth-Anything-3/
